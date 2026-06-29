@@ -1,0 +1,6 @@
+{
+  "name": "Vetted Hearts",
+  "description": "Consent-first relationship intelligence and digital footprint analysis to build safer, more authentic romantic connections.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
